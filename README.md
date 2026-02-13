@@ -11,6 +11,8 @@ Welcome to my digital lab! I document real-world attempts at building online pro
 - 🌐 [Official Blog](https://yurieblog.vercel.app)
 - 👤 [About the Author](https://yurieblog.vercel.app/about)
 - 📑 [About.me Profile](https://about.me/yuriej)
+- 🔵 [Bluesky](https://bsky.app/profile/yurieblog.bsky.social)
+- 🔴 [Reddit](https://www.reddit.com/user/YurieBlog)
 
 ---
 *Building with Next.js, Supabase, and TypeScript.*
