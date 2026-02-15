@@ -13,6 +13,7 @@ Welcome to my digital lab! I document real-world attempts at building online pro
 - 📑 [About.me Profile](https://about.me/yuriej)
 - 🔵 [Bluesky](https://bsky.app/profile/yurieblog.bsky.social)
 - 🔴 [Reddit](https://www.reddit.com/user/YurieBlog)
+- ⚫️ [Medium](https://medium.com/@yuriejiyubo)
 
 ---
 *Building with Next.js, Supabase, and TypeScript.*
